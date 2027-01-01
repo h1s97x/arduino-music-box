@@ -1,0 +1,24 @@
+# Arduino / arduino-cli build output
+build/
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.a
+*.o
+*.d
+*.lst
+*.lss
+*.sym
+
+# Python cache from tools/gen_songs.py
+__pycache__/
+*.pyc
+
+# Editors / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
